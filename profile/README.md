@@ -1,7 +1,7 @@
 ##  ¡Hola bienvenid@ a la comunidad Open Source Bancolombia! 👋
 
 En el siguiente link encontrarás información de como empezar a contribuir en nuestra comunidad: 
-[Guía de contrbución](https://bancolombia.github.io/)
+[Guía para Contribuidores](https://bancolombia.github.io/)
 
 <!--
 
